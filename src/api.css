@@ -1,0 +1,133 @@
+.api-practice {
+  font-family: 'Arial', sans-serif;
+  background-color: #F3F4F4;
+  min-height: 100vh;
+  padding: 40px;
+  color: #2C2C2C;
+}
+
+.api-practice h1 {
+  text-align: center;
+  color: #853953;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.post-form input,
+.post-form textarea {
+  padding: 10px 15px;
+  border: 1px solid #612D53;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #2C2C2C;
+  outline: none;
+}
+
+.post-form input:focus,
+.post-form textarea:focus {
+  border-color: #853953;
+  box-shadow: 0 0 5px #85395333;
+}
+
+.post-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.post-form .btn.submit {
+  background-color: #853953;
+  color: white;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.post-form .btn.submit:hover {
+  background-color: #612D53;
+}
+
+.loading, .error {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.error {
+  color: red;
+}
+
+.posts-table {
+  width: 100%;
+  border-collapse: collapse;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.posts-table th, .posts-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.posts-table th {
+  background-color: #853953;
+  color: white;
+}
+
+.posts-table tr:nth-child(even) {
+  background-color: #F9F9F9;
+}
+
+.posts-table tr:hover {
+  background-color: #EDEDED;
+}
+
+.posts-table .btn.edit,
+.posts-table .btn.delete {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-right: 5px;
+  transition: transform 0.2s ease;
+}
+
+.posts-table .btn.edit {
+  background-color: #612D53;
+  color: white;
+}
+
+.posts-table .btn.edit:hover {
+  background-color: #853953;
+  transform: scale(1.05);
+}
+
+.posts-table .btn.delete {
+  background-color: #F05454;
+  color: white;
+}
+
+.posts-table .btn.delete:hover {
+  background-color: #D94343;
+  transform: scale(1.05);
+}
